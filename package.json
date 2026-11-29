@@ -59,7 +59,7 @@
     "@angular/build": "^22.3.0",
     "@angular/cli": "^22.3.0",
     "@angular/compiler-cli": "^22.2.0",
-    "@axe-core/playwright": "^4.14.0",
+    "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
     "@lhci/cli": "0.15.1",
     "@playwright/test": "^1.65.1",
@@ -75,7 +75,7 @@
     "stylelint-config-standard": "^41.0.0",
     "typescript": "~6.0.3",
     "typescript-eslint": "8.73.0",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "overrides": {
     "openapi-typescript": {
